@@ -59,7 +59,7 @@ $ yarn test
 
 NPM:
 ```
-$ npm install
+$ npm install --legacy-peer-deps
 $ npm test
 ```
 
