@@ -1,10 +1,10 @@
-FROM node:8
+FROM node:22.23.4
 
 RUN mkdir /app
 WORKDIR /app
 
-COPY package.json /app/
-RUN npm install
+COPY package.json yarn.lock /app/
+RUN yarn install --frozen-lockfile
 COPY . /app
 
 ENV NODE_ENV development

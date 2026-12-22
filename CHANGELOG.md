@@ -1,5 +1,10 @@
 # Divvy Changelog
 
+## v1.8.1 (2026-12-22)
+
+* Docker: Upgrade the image from Node 8 to Node 22, and install dependencies from `yarn.lock`.
+* Docs: Fix the NPM install instructions for NPM 7 and newer.
+
 ## v1.8.0 (2026-02-18)
 
 * Feature: Optionally allow a redis connection over TLS with a `REDIS_USE_TLS` env var.
