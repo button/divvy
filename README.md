@@ -431,4 +431,4 @@ If you are using Prometheus, you may specify the `HTTP_SERVICE_PORT` and `PROMET
 
 Licensed under the MIT license. See `LICENSE.txt` for full terms.
 
-Copyright 2016-2019 Button, Inc.
+Copyright 2016-2026 Button, Inc.
